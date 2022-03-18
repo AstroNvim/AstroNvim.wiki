@@ -209,8 +209,6 @@ user/
 |   ├── toggleterm.lua
 |   ├── treesitter.lua
 │   └── nvim-tree.lua
-├── which-key/
-│   └── register_n_leader.lua
-└── luasnip/
-    └── vscode_snippet_paths.lua
+└── which-key/
+    └── register_n_leader.lua
 ```
