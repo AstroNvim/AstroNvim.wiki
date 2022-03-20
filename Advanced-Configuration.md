@@ -7,7 +7,9 @@ For basic usage check out the main [README](https://github.com/kabinspace/AstroV
 | `init.lua` table key           | Expected Format                    | Use Case                                                                            |
 | ------------------------------ | ---------------------------------- | ----------------------------------------------------------------------------------- |
 | `colorscheme`                  | `string`                           | The colorscheme to be set                                                           |
-| `default_theme`                | `table` or `function(table)...end` | Set available options for the default theme                                         |
+| `default_theme`                | `table`                            | Set available options for the default theme (`diagnostics_style`)                   |
+| `default_theme.colors`         | `table` or `function(table)...end` | Modify the default theme's color table                                              |
+| `default_theme.highlights`     | `table` or `function(table)...end` | Modify the default theme's highlight groups                                         |
 | `diagnostics`                  | `table` or `function(table)...end` | Modify the default vim diagnostics options                                          |
 | `enabled`                      | `table` or `function(table)...end` | Easily enable or disable default plugins                                            |
 | `polish`                       | `function()...end`                 | Lua function to be run last. Good place for setting vim options and adding mappings |
@@ -192,6 +194,10 @@ A heavily modified AstroVim setup that leverages these separate files could have
 user/
 ├── init.lua
 ├── null-ls.lua
+├── default_theme/
+│   ├── init.lua
+│   ├── colors.lua
+│   └── highlights.lua
 ├── diagnostics.lua
 ├── lsp/
 │   ├── on_attach.lua
