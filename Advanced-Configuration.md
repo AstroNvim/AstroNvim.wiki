@@ -12,6 +12,7 @@ For basic usage check out the main [README](https://github.com/kabinspace/AstroV
 | `default_theme.highlights`     | `table` or `function(table)...end` | Modify the default theme's highlight groups                                         |
 | `diagnostics`                  | `table` or `function(table)...end` | Modify the default vim diagnostics options                                          |
 | `enabled`                      | `table` or `function(table)...end` | Easily enable or disable default plugins                                            |
+| `luasnip`                      | `table` or `function(table)...end` | Modify available `luasnip` options                                                  |
 | `polish`                       | `function()...end`                 | Lua function to be run last. Good place for setting vim options and adding mappings |
 | `plugins.init`                 | `table` or `function(table)...end` | Modify the default plugins table such as adding new plugins                         |
 | `plugins.autopairs`            | `table` or `function(table)...end` | Modify the `autopairs.setup()` options                                              |
@@ -36,7 +37,6 @@ For basic usage check out the main [README](https://github.com/kabinspace/AstroV
 | `lsp.server_registration`      | `function(server, opts)...end`     | Modify the `lsp-installer` `server_registration` function                           |
 | `lsp.server-settings.<lsp>`    | `table` or `function(table)...end` | Modify the LSP server settings, replace `<lsp>` with server name                    |
 | `which-key.register_n_leader`  | `table` or `function(table)...end` | Modify the default which-key normal mode bindings with `<leader>` prefix            |
-| `luasnip.vscode_snippet_paths` | `table` or `function(table)...end` | Add paths with extra VS Code style snippets to be included in `luasnip`             |
 
 ## Supported init.lua Override Formats
 
@@ -205,6 +205,7 @@ user/
 │   └── server-settings/
 │       ├── texlab.lua
 │       └── yamlls.lua
+├── luasnip.lua
 ├── plugins/
 |   ├── init.lua
 │   ├── bufferline.lua
