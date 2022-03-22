@@ -68,7 +68,7 @@
 | Implementation       | `gi`               |
 | References           | `gr`               |
 | Open Float           | `go`               |
-| Symbol Outline       | `Space + s`        |
+| Symbol Outline       | `Space + lS`       |
 
 # Telescope Mappings
 
@@ -86,8 +86,9 @@
 | Registers       | `Space + sr`               |
 | Keymaps         | `Space + sk`               |
 | Commands        | `Space + sc`               |
-| LSP Symbols     | `Space + ls`
-| LSP Diagnostics | `Space + lD`
+| LSP Symbols     | `Space + ls`               |
+| LSP References  | `Space + lR`               |
+| LSP Diagnostics | `Space + lD`               |
 
 # Toggle Terminal Mappings
 
