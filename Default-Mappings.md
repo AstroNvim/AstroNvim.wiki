@@ -32,7 +32,7 @@
 | Format Document      | `Space + lf`       |
 | Symbols Outline      | `Space + s`        |
 | Line Diagnostics     | `gl`, `Space + ld` |
-| All Diagnostics      | Space + lD`        |
+| All Diagnostics      | `Space + lD`       |
 | Code Actions         | `ca`, `Space + la` |
 | Rename               | `rn`, `Space + lr` |
 | Document Symbols     | `Space + ls`       |
@@ -46,12 +46,19 @@
 
 # Telescope Mappings
 
-| Action      | Mappings     |
-|-------------|--------------|
-| Live Grep   | `Space + fw` |
-| Git Status  | `Space + gt` |
-| Git Commits | `Space + gc` |
-| Find files  | `Space + ff` |
-| Buffers     | `Space + fb` |
-| Help Tags   | `Space + fh` |
-| Old Files   | `Space + fo` |
+| Action          | Mappings                   |
+|-----------------|----------------------------|
+| Live Grep       | `Space + fw`               |
+| Git Status      | `Space + gt`               |
+| Git Branches    | `Space + gb`, `Space + sb` |
+| Git Commits     | `Space + gc`               |
+| Find files      | `Space + ff`               |
+| Buffers         | `Space + fb`               |
+| Help Tags       | `Space + fh`, `Space + sh` |
+| Old Files       | `Space + fo`               |
+| Man Pages       | `Space + sm`               |
+| Registers       | `Space + sr`               |
+| Keymaps         | `Space + sk`               |
+| Commands        | `Space + sc`               |
+| LSP Symbols     | `Space + ls`
+| LSP Diagnostics | `Space + lD`
