@@ -14,13 +14,23 @@
 | Right Window    | `Ctrl + l`             |
 | Force Write     | `Ctrl + w`             |
 | Force Quit      | `Ctrl + q`             |
+| Close Buffer    | `Space + c`
 | Terminal        | `Ctrl + \`             |
 | Next Buffer     | `Shift + l`            |
 | Previous Buffer | `Shift + h`            |
 | Comment         | `Space + /`            |
 | NvimTreeToggle  | `Space + e`            |
 | NvimTreeFocus   | `Space + o`            |
-| Save Session    | `s + s`                |
+
+# Dashboard Mappings
+
+| Action         | Mappings                  |
+|----------------|---------------------------|
+| Dashboard      | `Space + d`, `Space + db` |
+| Dashboard Jump | `Space + db`              |
+| New File       | `Space + fn`              |
+| Load Session   | `Space + sl`              |
+| Save Session   | `Space + ss`              |
 
 # Packer Mappings
 
