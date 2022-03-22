@@ -22,6 +22,16 @@
 | NvimTreeFocus   | `Space + o`            |
 | Save Session    | `s + s`                |
 
+# Packer Mappings
+
+| Action         | Mappings     |
+|----------------|--------------|
+| Packer Compile | `Space + pc` |
+| Packer Install | `Space + pi` |
+| Packer Sync    | `Space + ps` |
+| Packer Status  | `Space + pS` |
+| Packer Update  | `Space + pu` |
+
 # LSP Mappings
 
 | Action               | Mappings           |
@@ -62,3 +72,15 @@
 | Commands        | `Space + sc`               |
 | LSP Symbols     | `Space + ls`
 | LSP Diagnostics | `Space + lD`
+
+# Toggle Terminal Mappings
+
+| Action                    | Mappings                   |
+|---------------------------|----------------------------|
+| Floating Terminal         | `Space + tf`               |
+| Horizontal Split Terminal | `Space + th`               |
+| Vertical Split Terminal   | `Space + tv`               |
+| LazyGit                   | `Space + tg`, `Space + gg` |
+| Node                      | `Space + tn`               |
+| NCDU                      | `Space + tu`               |
+| Htop                      | `Space + tt`               |
