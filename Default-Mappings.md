@@ -19,8 +19,13 @@
 | Next Buffer     | `Shift + l`            |
 | Previous Buffer | `Shift + h`            |
 | Comment         | `Space + /`            |
-| NvimTreeToggle  | `Space + e`            |
-| NvimTreeFocus   | `Space + o`            |
+
+# Nvim Tree
+
+| Action         | Mappings    |
+|----------------|-------------|
+| NvimTreeToggle | `Space + e` |
+| NvimTreeFocus  | `Space + o` |
 
 # Dashboard Mappings
 
@@ -63,6 +68,7 @@
 | Implementation       | `gi`               |
 | References           | `gr`               |
 | Open Float           | `go`               |
+| Symbol Outline       | `Space + s`        |
 
 # Telescope Mappings
 
@@ -87,6 +93,7 @@
 
 | Action                    | Mappings                   |
 |---------------------------|----------------------------|
+| Toggle Terminal           | `Space + \`                |
 | Floating Terminal         | `Space + tf`               |
 | Horizontal Split Terminal | `Space + th`               |
 | Vertical Split Terminal   | `Space + tv`               |
@@ -94,3 +101,16 @@
 | Node                      | `Space + tn`               |
 | NCDU                      | `Space + tu`               |
 | Htop                      | `Space + tt`               |
+
+# Git Mappings
+
+| Action        | Mappings     |
+|---------------|--------------|
+| Next Hunk     | `Space + gj` |
+| Previous Hunk | `Space + gk` |
+| Blame Line    | `Space + gl` |
+| Preview Hunk  | `Space + gp` |
+| Reset Hunk    | `Space + gr` |
+| Stage Hunk    | `Space + gs` |
+| Unstage Hunk  | `Space + gu` |
+| Git Diff      | `Space + gd` |
