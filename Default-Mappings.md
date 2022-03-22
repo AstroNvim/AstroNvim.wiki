@@ -24,21 +24,25 @@
 
 # LSP Mappings
 
-| Action               | Mappings    |
-|----------------------|-------------|
-| Hover Document       | `Shift + k` |
-| Symbols Outline      | `Space + s` |
-| Set Local List       | `Space + p` |
-| Line Diagnostics     | `gl`        |
-| Code Actions         | `ca`        |
-| Rename               | `rn`        |
-| Diagnostic Next      | `gj`        |
-| Diagnostics Previous | `gk`        |
-| Declaration          | `gD`        |
-| Definition           | `gd`        |
-| Implementation       | `gi`        |
-| References           | `gr`        |
-| Open Float           | `go`        |
+| Action               | Mappings           |
+|----------------------|--------------------|
+| LSP Info             | `Space + li`       |
+| LSP Installer        | `Space + lI`       |
+| Hover Document       | `Shift + k`        |
+| Format Document      | `Space + lf`       |
+| Symbols Outline      | `Space + s`        |
+| Line Diagnostics     | `gl`, `Space + ld` |
+| All Diagnostics      | Space + lD`        |
+| Code Actions         | `ca`, `Space + la` |
+| Rename               | `rn`, `Space + lr` |
+| Document Symbols     | `Space + ls`       |
+| Diagnostic Next      | `gj`               |
+| Diagnostics Previous | `gk`               |
+| Declaration          | `gD`               |
+| Definition           | `gd`               |
+| Implementation       | `gi`               |
+| References           | `gr`               |
+| Open Float           | `go`               |
 
 # Telescope Mappings
 
