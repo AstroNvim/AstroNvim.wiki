@@ -98,7 +98,7 @@
 | Floating Terminal         | `Space + tf`               |
 | Horizontal Split Terminal | `Space + th`               |
 | Vertical Split Terminal   | `Space + tv`               |
-| LazyGit                   | `Space + tg`, `Space + gg` |
+| LazyGit                   | `Space + tl`, `Space + gg` |
 | Node                      | `Space + tn`               |
 | NCDU                      | `Space + tu`               |
 | Htop                      | `Space + tt`               |
