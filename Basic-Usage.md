@@ -36,7 +36,7 @@ To hover over a document you need to press `Shift` + `k`
 
 #### Open rename prompt
 
-To open rename prompt you need to press `r` + `n`
+To open rename prompt you need to press `Space` + `rn`
 
 #### Go to definition
 
@@ -44,7 +44,7 @@ To go to the definition you need to press `g` + `d`
 
 #### Code actions
 
-To use code actions you need to press `c` + `a`
+To use code actions you need to press `Space` + `la`
 
 #### Telescope search
 

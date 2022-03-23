@@ -1,7 +1,7 @@
 # General Mappings
 
 | Action          | Mappings               |
-|-----------------|------------------------|
+| --------------- | ---------------------- |
 | Leader key      | `Space`                |
 | Escape key      | `ii`, `jj`, `jk`, `kj` |
 | Resize up       | `Ctrl + Up`            |
@@ -14,7 +14,7 @@
 | Right Window    | `Ctrl + l`             |
 | Force Write     | `Ctrl + s`             |
 | Force Quit      | `Ctrl + q`             |
-| Close Buffer    | `Space + c`
+| Close Buffer    | `Space + c`            |
 | Terminal        | `Ctrl + \`             |
 | Next Buffer     | `Shift + l`            |
 | Previous Buffer | `Shift + h`            |
@@ -23,21 +23,21 @@
 # Bufferline
 
 | Action            | Mappings |
-|-------------------|----------|
+| ----------------- | -------- |
 | Move Buffer Right | `}`      |
 | Move Buffer Left  | `{`      |
 
 # Nvim Tree
 
 | Action         | Mappings    |
-|----------------|-------------|
+| -------------- | ----------- |
 | NvimTreeToggle | `Space + e` |
 | NvimTreeFocus  | `Space + o` |
 
 # Dashboard Mappings
 
 | Action         | Mappings                  |
-|----------------|---------------------------|
+| -------------- | ------------------------- |
 | Dashboard      | `Space + d`, `Space + db` |
 | Dashboard Jump | `Space + db`              |
 | New File       | `Space + fn`              |
@@ -47,7 +47,7 @@
 # Packer Mappings
 
 | Action         | Mappings     |
-|----------------|--------------|
+| -------------- | ------------ |
 | Packer Compile | `Space + pc` |
 | Packer Install | `Space + pi` |
 | Packer Sync    | `Space + ps` |
@@ -56,31 +56,31 @@
 
 # LSP Mappings
 
-| Action               | Mappings           |
-|----------------------|--------------------|
-| LSP Info             | `Space + li`       |
-| LSP Installer        | `Space + lI`       |
-| Hover Document       | `Shift + k`        |
-| Format Document      | `Space + lf`       |
-| Symbols Outline      | `Space + lS`        |
-| Line Diagnostics     | `gl`, `Space + ld` |
-| All Diagnostics      | `Space + lD`       |
-| Code Actions         | `ca`, `Space + la` |
-| Rename               | `rn`, `Space + lr` |
-| Document Symbols     | `Space + ls`       |
-| Diagnostic Next      | `gj`               |
-| Diagnostics Previous | `gk`               |
-| Declaration          | `gD`               |
-| Definition           | `gd`               |
-| Implementation       | `gi`               |
-| References           | `gr`               |
-| Open Float           | `go`               |
-| Symbol Outline       | `Space + lS`       |
+| Action               | Mappings                   |
+| -------------------- | -------------------------- |
+| LSP Info             | `Space + li`               |
+| LSP Installer        | `Space + lI`               |
+| Hover Document       | `Shift + k`                |
+| Format Document      | `Space + lf`               |
+| Symbols Outline      | `Space + lS`               |
+| Line Diagnostics     | `gl`, `Space + ld`         |
+| All Diagnostics      | `Space + lD`               |
+| Code Actions         | Space + la`                |
+| Rename               | `Space + rn`, `Space + lr` |
+| Document Symbols     | `Space + ls`               |
+| Diagnostic Next      | `gj`                       |
+| Diagnostics Previous | `gk`                       |
+| Declaration          | `gD`                       |
+| Definition           | `gd`                       |
+| Implementation       | `gi`                       |
+| References           | `gr`                       |
+| Open Float           | `go`                       |
+| Symbol Outline       | `Space + lS`               |
 
 # Telescope Mappings
 
 | Action          | Mappings                   |
-|-----------------|----------------------------|
+| --------------- | -------------------------- |
 | Live Grep       | `Space + fw`               |
 | Git Status      | `Space + gt`               |
 | Git Branches    | `Space + gb`, `Space + sb` |
@@ -100,7 +100,7 @@
 # Toggle Terminal Mappings
 
 | Action                    | Mappings                   |
-|---------------------------|----------------------------|
+| ------------------------- | -------------------------- |
 | Toggle Terminal           | `Space + \`                |
 | Floating Terminal         | `Space + tf`               |
 | Horizontal Split Terminal | `Space + th`               |
@@ -113,7 +113,7 @@
 # Git Mappings
 
 | Action        | Mappings     |
-|---------------|--------------|
+| ------------- | ------------ |
 | Next Hunk     | `Space + gj` |
 | Previous Hunk | `Space + gk` |
 | Blame Line    | `Space + gl` |
