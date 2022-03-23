@@ -62,7 +62,7 @@
 | LSP Installer        | `Space + lI`       |
 | Hover Document       | `Shift + k`        |
 | Format Document      | `Space + lf`       |
-| Symbols Outline      | `Space + s`        |
+| Symbols Outline      | `Space + lS`        |
 | Line Diagnostics     | `gl`, `Space + ld` |
 | All Diagnostics      | `Space + lD`       |
 | Code Actions         | `ca`, `Space + la` |
