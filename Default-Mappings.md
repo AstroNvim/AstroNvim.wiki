@@ -20,6 +20,13 @@
 | Previous Buffer | `Shift + h`            |
 | Comment         | `Space + /`            |
 
+# Bufferline
+
+| Action            | Mappings |
+|-------------------|----------|
+| Move Buffer Right | `}`      |
+| Move Buffer Left  | `{`      |
+
 # Nvim Tree
 
 | Action         | Mappings    |
