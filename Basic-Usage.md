@@ -16,7 +16,7 @@ To toggle terminal you need to press `Ctrl` + `\`
 
 #### Opening LSP symbols
 
-To toggle symbols outline you need to press `Space` + `s`
+To toggle symbols outline you need to press `Space` + `lS`
 
 #### Close buffer
 
@@ -84,8 +84,3 @@ To resize buffer to the left you need to press `Ctrl` + `left key`<br>
 To resize buffer to the right you need to press `Ctrl` + `right key`<br>
 To resize buffer to the top you need to press `Ctrl` + `up key`<br>
 To resize buffer to the bottom you need to press `Ctrl` + `down key`
-
-#### Disable default plugins
-
-To disable default plugins you need to go to `lua/user/settings.lua` in [here](https://github.com/kabinspace/AstroVim/blob/d60e83d7cc197407109b9c00e5c33dfabefa4d46/lua/user/settings.lua#L32#L48)
-and set it to `false` and do `:PackerSync` to delete them
