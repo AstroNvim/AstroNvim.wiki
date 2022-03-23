@@ -12,7 +12,7 @@
 | Down Window     | `Ctrl + j`             |
 | Left Window     | `Ctrl + h`             |
 | Right Window    | `Ctrl + l`             |
-| Force Write     | `Ctrl + w`             |
+| Force Write     | `Ctrl + s`             |
 | Force Quit      | `Ctrl + q`             |
 | Close Buffer    | `Space + c`
 | Terminal        | `Ctrl + \`             |
