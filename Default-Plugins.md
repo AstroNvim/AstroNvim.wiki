@@ -6,9 +6,10 @@
 | Optimiser                | https://github.com/lewis6991/impatient.nvim                    |
 | Lua Functions            | https://github.com/nvim-lua/plenary.nvim                       |
 | Popup API                | https://github.com/nvim-lua/popup.nvim                         |
+| Neovim UI Enhancer       | https://github.com/stevearc/dressing.nvim                      |
 | Boost Startup time       | https://github.com/nathom/filetype.nvim                        |
 | Curshold Fix             | https://github.com/antoinemadec/FixCursorHold.nvim             |
-| Smart Splits             | https://github.com/mrjones2014/smart-splits.nvim               |
+| Smarter Splits           | https://github.com/mrjones2014/smart-splits.nvim               |
 | Icons                    | https://github.com/ryanoasis/vim-devicons                      |
 | Bufferline               | https://github.com/akinsho/bufferline.nvim                     |
 | Buffer Closing           | https://github.com/moll/vim-bbye                               |
@@ -27,7 +28,6 @@
 | LSP Completion           | https://github.com/hrsh7th/nvim-cmp                            |
 | LSP Manager              | https://github.com/williamboman/nvim-lsp-installer             |
 | Built-in LSP             | https://github.com/neovim/nvim-lspconfig                       |
-| LSP Enhancer             | https://github.com/tami5/lspsaga.nvim                          |
 | LSP Symbols              | https://github.com/simrat39/symbols-outline.nvim               |
 | Formatting & Linting     | https://github.com/jose-elias-alvarez/null-ls.nvim             |
 | Fuzzy Finder             | https://github.com/nvim-telescope/telescope.nvim               |
