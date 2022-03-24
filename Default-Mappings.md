@@ -90,6 +90,7 @@
 | Help Tags       | `Space + fh`, `Space + sh` |
 | Old Files       | `Space + fo`               |
 | Man Pages       | `Space + sm`               |
+| Notifications   | `Space + sn`               |
 | Registers       | `Space + sr`               |
 | Keymaps         | `Space + sk`               |
 | Commands        | `Space + sc`               |
