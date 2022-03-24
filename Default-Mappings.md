@@ -72,7 +72,7 @@
 | Diagnostics Previous | `gk`                       |
 | Declaration          | `gD`                       |
 | Definition           | `gd`                       |
-| Implementation       | `gi`                       |
+| Implementation       | `gI`                       |
 | References           | `gr`                       |
 | Open Float           | `go`                       |
 | Symbol Outline       | `Space + lS`               |
