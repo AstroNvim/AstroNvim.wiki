@@ -1,13 +1,14 @@
 # Plugins used in AstroVim
 
 | Plugin                   | Git Repository                                                 |
-|--------------------------|----------------------------------------------------------------|
+| ------------------------ | -------------------------------------------------------------- |
 | Plugin Manager           | https://github.com/wbthomason/packer.nvim                      |
 | Optimiser                | https://github.com/lewis6991/impatient.nvim                    |
 | Lua Functions            | https://github.com/nvim-lua/plenary.nvim                       |
 | Popup API                | https://github.com/nvim-lua/popup.nvim                         |
 | Boost Startup time       | https://github.com/nathom/filetype.nvim                        |
 | Curshold Fix             | https://github.com/antoinemadec/FixCursorHold.nvim             |
+| Smart Splits             | https://github.com/mrjones2014/smart-splits.nvim               |
 | Icons                    | https://github.com/ryanoasis/vim-devicons                      |
 | Bufferline               | https://github.com/akinsho/bufferline.nvim                     |
 | Buffer Closing           | https://github.com/moll/vim-bbye                               |
