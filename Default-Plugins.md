@@ -14,7 +14,7 @@
 | Icons                    | https://github.com/ryanoasis/vim-devicons                      |
 | Bufferline               | https://github.com/akinsho/bufferline.nvim                     |
 | Buffer Closing           | https://github.com/moll/vim-bbye                               |
-| File Explorer            | https://github.com/kyazdani42/nvim-tree.lua                    |
+| File Explorer            | https://github.com/nvim-neo-tree/neo-tree.nvim                 |
 | Statusline               | https://github.com/nvim-lualine/lualine.nvim                   |
 | Syntax Highlighting      | https://github.com/nvim-treesitter/nvim-treesitter             |
 | Parenthesis Highlighting | https://github.com/p00f/nvim-ts-rainbow                        |

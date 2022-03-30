@@ -27,12 +27,12 @@
 | Move Buffer Right | `}`      |
 | Move Buffer Left  | `{`      |
 
-# Nvim Tree
+# Neo-Tree
 
 | Action         | Mappings    |
 | -------------- | ----------- |
-| NvimTreeToggle | `Space + e` |
-| NvimTreeFocus  | `Space + o` |
+| Neotree toggle | `Space + e` |
+| Neotree focus  | `Space + o` |
 
 # Dashboard Mappings
 
