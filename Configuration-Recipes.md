@@ -153,7 +153,7 @@ return {
 
 Create a folder inside of your `user/` folder called `snippets`. Add snippets to that folder that follow the vscode style as described in the [Documentation](https://github.com/L3MON4D3/LuaSnip/blob/master/DOC.md#vscode-snippets-loader)
 
-Example `*.vue` snippet in `snippets/vue.json`:
+<details><summary>Example Vue snippet in user/snippets/vue.json</summary>
 
 ```json
 {
@@ -177,3 +177,5 @@ Example `*.vue` snippet in `snippets/vue.json`:
   }
 }
 ```
+
+</details>
