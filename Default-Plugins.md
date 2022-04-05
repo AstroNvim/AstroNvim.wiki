@@ -7,7 +7,7 @@
 | Lua Functions            | https://github.com/nvim-lua/plenary.nvim                       |
 | Popup API                | https://github.com/nvim-lua/popup.nvim                         |
 | Notifications            | https://github.com/rcarriga/nvim-notify                        |
-| Neovim UI Enhancer       | https://github.com/stevearc/dressing.nvim                      |
+| Neovim UI Enhancer       | https://github.com/MunifTanjim/nui.nvim                        |
 | Boost Startup time       | https://github.com/nathom/filetype.nvim                        |
 | Curshold Fix             | https://github.com/antoinemadec/FixCursorHold.nvim             |
 | Smarter Splits           | https://github.com/mrjones2014/smart-splits.nvim               |
