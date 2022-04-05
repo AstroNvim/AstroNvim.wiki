@@ -174,6 +174,27 @@ return {
 
 Create a folder inside of your `user/` folder called `snippets`. Add snippets to that folder that follow the vscode style as described in the [Documentation](https://github.com/L3MON4D3/LuaSnip/blob/master/DOC.md#vscode-snippets-loader)
 
+<details><summary>Necessary configuration file in user/snippets/package.json</summary>
+
+```json
+{
+  "name": "user snippets",
+  "engines": {
+    "vscode": "^1.11.0"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "vue",
+        "path": "./vue.json"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
 <details><summary>Example Vue snippet in user/snippets/vue.json</summary>
 
 ```json
