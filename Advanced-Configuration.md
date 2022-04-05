@@ -27,6 +27,7 @@ For basic usage check out the main [README](https://github.com/kabinspace/AstroV
 | `plugins.gitsigns`                | `table` or `function(table)...end` | Modify the `gitsigns.setup()` options                                               |
 | `plugins.nvim-web-devicons`       | `table` or `function(table)...end` | Modify the `nvim-web-devicons.setup()` options                                      |
 | `plugins.indent_blankline`        | `table` or `function(table)...end` | Modify the `indent_blankline.setup()` options                                       |
+| `plugins.indent-o-matic`          | `table` or `function(table)...end` | Modify the `indent-o-matic.setup()` options                                         |
 | `plugins.lualine`                 | `table` or `function(table)...end` | Modify the `lualine.setup()` options                                                |
 | `plugins.lspsaga`                 | `table` or `function(table)...end` | Modify the `lspsaga.setup()` options                                                |
 | `plugins.neoscroll`               | `table` or `function(table)...end` | Modify the `neoscroll.setup()` options                                              |
