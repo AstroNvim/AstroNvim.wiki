@@ -323,3 +323,10 @@ return {
 ```
 
 </details>
+
+# "Black Belt" AstroVim User Configurations
+
+This is a collection of advanced fully complete AstroVim user configurations for reference:
+
+- [mehalter](https://git.mehalter.com/mehalter/AstroVim_user)
+- [hunger](https://github.com/hunger/AstroVim/tree/my_config/lua/user)
