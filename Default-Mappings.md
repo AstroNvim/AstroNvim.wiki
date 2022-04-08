@@ -36,13 +36,12 @@
 
 # Dashboard Mappings
 
-| Action         | Mappings                  |
-| -------------- | ------------------------- |
-| Dashboard      | `Space + d`, `Space + db` |
-| Dashboard Jump | `Space + db`              |
-| New File       | `Space + fn`              |
-| Load Session   | `Space + sl`              |
-| Save Session   | `Space + ss`              |
+| Action         | Mappings     |
+| -------------- | ------------ |
+| Dashboard      | `Space + d`  |
+| New File       | `Space + fn` |
+| Load Session   | `Space + sl` |
+| Save Session   | `Space + ss` |
 
 # Packer Mappings
 
